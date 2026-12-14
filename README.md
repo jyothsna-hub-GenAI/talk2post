@@ -1,6 +1,6 @@
 # Talk2Post
 
-![Talk2Post screenshot](images_pdf.pdf)
+![Talk2Post screenshot](screenshot.png)
 Turn a video of you talking into ready-to-post Instagram captions.
 
 Upload a video and Gemini listens to it, transcribes what you said and writes three caption options (hook, body and hashtags) in your tone. You edit, copy and post.
